@@ -50,8 +50,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: picklematch-apk
-<<<<<<< HEAD
           path: ${{ steps.p.outputs.dir }}/build/app/outputs/flutter-apk/app-release.apk
-=======
-          path: ${{ steps.p.outputs.dir }}/build/app/outputs/flutter-apk/app-release.apk
->>>>>>> 1abb878aabdfa91119d7839654d6b3c06565eb16
