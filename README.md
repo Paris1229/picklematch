@@ -33,6 +33,24 @@ flutter pub get
 flutter run
 ```
 
+## Python desktop conversion
+
+A Tkinter/Python implementation of the core app is available at
+`pm/python/picklematch.py`. It uses the Python standard library and stores data
+in `pm/python/picklematch.db`.
+
+```bash
+cd pm/python
+python picklematch.py
+```
+
+Run the conversion tests with:
+
+```bash
+cd pm/python
+python -m unittest test_picklematch.py
+```
+
 ## App features
 
 - Add and edit players
